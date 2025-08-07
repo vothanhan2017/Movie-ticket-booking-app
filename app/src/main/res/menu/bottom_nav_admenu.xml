@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/navigation_account"
+        android:icon="@drawable/baseline_account_circle_24"
+        android:visible="true"
+        android:iconTint="@color/white"
+        android:title="Tài khoản"/>
+
+    <item
+        android:id="@+id/navigation_film"
+        android:icon="@drawable/baseline_local_movies_24"
+        android:visible="true"
+        android:iconTint="@color/white"
+        android:title="Phim"/>
+
+    <item
+        android:id="@+id/navigation_cinema"
+        android:icon="@drawable/baseline_other_houses_24"
+        android:visible="true"
+        android:iconTint="@color/white"
+        android:title="Rạp"/>
+    <item
+        android:id="@+id/navigation_bill"
+        android:icon="@drawable/baseline_newspaper_24"
+        android:visible="true"
+        android:iconTint="@color/white"
+        android:title="Hóa đơn"/>
+    <item
+        android:id="@+id/navigation_bapnuoc"
+        android:icon="@drawable/baseline_fastfood_24"
+        android:visible="true"
+        android:iconTint="@color/white"
+        android:title="Bắp nước"/>
+
+
+
+</menu>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".admin.taikhoan.TaiKhoanAdminFragment"
+    android:background="@drawable/ticket_background"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/background_admin"
+        >
+        <ImageView
+            android:id="@+id/btnLogOut"
+            android:layout_width="50dp"
+            android:layout_height="62dp"
+            android:src="@drawable/baseline_logout_24"
+            />
+        <TextView
+            android:padding="12dp"
+            android:id="@+id/tvHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Danh sách suất chiếu"
+            android:textSize="30sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:gravity="center"
+            />
+    </LinearLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_marginTop="63dp"
+        android:id="@+id/rvSuatChieu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/ticket_background_trans" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/add_Button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:backgroundTint="#EF720A"
+        android:src="@drawable/baseline_add_24"
+        android:layout_marginLeft="300dp"
+        android:layout_marginTop="700dp"/>
+</FrameLayout>

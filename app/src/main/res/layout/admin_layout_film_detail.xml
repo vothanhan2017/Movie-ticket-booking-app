@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/ticket_background_trans"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/btnBack"
+        android:layout_width="60dp"
+        android:layout_height="40dp"
+        android:src="@drawable/baseline_arrow_back_24"
+        app:layout_constraintEnd_toStartOf="@+id/nameFilm_txt"
+        tools:layout_editor_absoluteY="22dp" />
+
+    <TextView
+        android:textColor="@color/white"
+        android:id="@+id/nameFilm_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Spiderman : No way home"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.566"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.005" />
+
+    <WebView
+        android:id="@+id/vidTrailer"
+        android:layout_width="350dp"
+        android:layout_height="180dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.54"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.115" />
+
+    <TextView
+        android:textColor="@color/white"
+        android:id="@+id/trailer_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trailer"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.084"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.056" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:id="@+id/mieuta"
+        android:textColor="@color/white"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mô tả"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHorizontal_bias="0.084"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.326" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:id="@+id/mota_txt"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:justificationMode="inter_word"
+        android:text="Với danh tính của Người Nhện giờ đã được tiết lộ, Peter đã nhờ đến sự giúp đỡ của Doctor Strange. Khi một câu thần chú sai, những kẻ thù nguy hiểm từ các thế giới khác bắt đầu xuất hiện, buộc Peter phải khám phá ra ý nghĩa thực sự của việc trở thành Người Nhện."
+        android:textColor="@color/white"
+        android:textSize="18dp"
+        app:layout_constraintTop_toBottomOf="@id/mieuta"
+        app:layout_constraintHorizontal_bias="0.524"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintVertical_bias="0.384" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:id="@+id/theLoaiPhim_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thể loại : "
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintHorizontal_bias="0.093"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/mota_txt" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:textColor="@color/white"
+        android:id="@+id/thoiLuongPhim_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="412dp"
+        android:text="Thời lượng : "
+        android:textStyle="bold"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/theLoaiPhim_txt"
+        app:layout_constraintBottom_toTopOf="@+id/doTuoi_txt"
+        app:layout_constraintHorizontal_bias="0.098"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <TextView
+        android:textColor="@color/white"
+        android:layout_marginTop="20dp"
+        android:id="@+id/daoDien_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Đạo diễn : "
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintHorizontal_bias="0.076"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/doTuoi_txt"
+        app:layout_constraintTop_toBottomOf="@id/doTuoi_txt" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:textColor="@color/white"
+        android:id="@+id/doTuoi_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Độ tuổi : "
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintHorizontal_bias="0.091"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/thoiLuongPhim_txt"
+        app:layout_constraintVertical_bias="0.612" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:id="@+id/theLoai_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Hành động, tâm lý"
+        app:layout_constraintTop_toBottomOf="@id/mota_txt"
+        app:layout_constraintStart_toEndOf="@+id/theLoaiPhim_txt"
+
+        />
+
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:textColor="@color/white"
+        android:id="@+id/thoiLuong_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="120 phút"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/theLoai_txt"
+        app:layout_constraintStart_toEndOf="@+id/thoiLuongPhim_txt" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:textColor="@color/white"
+        android:id="@+id/gioiHanTuoi_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="13+ "
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/thoiLuong_txt"
+        app:layout_constraintStart_toEndOf="@+id/doTuoi_txt" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:textColor="@color/white"
+        android:id="@+id/tenDaoDien_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="Nguyễn Văn Cu"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/gioiHanTuoi_txt"
+        app:layout_constraintStart_toEndOf="@+id/daoDien_txt" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:textColor="@color/white"
+        android:id="@+id/textView33"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ngày chiếu : "
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintHorizontal_bias="0.103"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/daoDien_txt"
+        app:layout_constraintTop_toBottomOf="@id/daoDien_txt" />
+
+    <TextView
+        android:layout_marginTop="20dp"
+
+        android:textColor="@color/white"
+        android:id="@+id/ngayChieu_txt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="01/01/2024"
+        android:textSize="18sp"
+        app:layout_constraintHorizontal_bias="0.371"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/textView33"
+        app:layout_constraintTop_toBottomOf="@id/tenDaoDien_txt" />
+</androidx.constraintlayout.widget.ConstraintLayout>

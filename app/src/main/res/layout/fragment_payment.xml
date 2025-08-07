@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.payment.PaymentFragment"
+    android:orientation="vertical"
+    android:id="@+id/bottomPayment"
+    android:background="@drawable/background_payment"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Thanh toán"
+                android:textColor="#D3CACA"
+                android:textSize="33sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                />
+
+            <ImageView
+                android:layout_width="350dp"
+                android:layout_height="231dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="30dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/thevisa" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Số tài khoản"
+                android:textColor="#FAF4F4"
+                android:textSize="25sp"
+                android:layout_marginTop="30dp"
+                android:layout_marginLeft="30dp"
+                />
+
+            <EditText
+                android:id="@+id/cardNumber"
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:backgroundTint="#DACDCD"
+                android:hint="xxxx xxxx xxxx 1234"
+                android:textColorHint="#FFFFFF"
+                android:textSize="25sp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ngân hàng"
+                android:textColor="#FAF4F4"
+                android:textSize="25sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginLeft="30dp"
+                />
+
+            <EditText
+                android:id="@+id/bank"
+                android:layout_width="350dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:backgroundTint="#DACDCD"
+                android:hint="Bank"
+                android:textColorHint="#FFFFFF"
+                android:textSize="25sp" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="161dp"
+                android:layout_marginTop="30dp">
+
+                <TextView
+                    android:id="@+id/expireCard"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginEnd="251dp"
+                    android:layout_marginBottom="118dp"
+                    android:text="Hạn của thẻ"
+                    android:textColor="@color/white"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/cvv"
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginEnd="38dp"
+                    android:layout_marginBottom="118dp"
+                    android:text="CVV"
+                    android:textColor="#D3CACA"
+                    android:textSize="20sp" />
+
+                <EditText
+                    android:id="@+id/dayOfcard"
+                    android:layout_width="120dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginEnd="239dp"
+                    android:layout_marginBottom="67dp"
+                    android:hint="00/00"
+                    android:inputType="date"
+                    android:textSize="20sp"
+                    android:textColorHint="@color/white"
+                    android:backgroundTint="@color/white"/>
+
+                <EditText
+                    android:id="@+id/cvvCode"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginEnd="90dp"
+                    android:layout_marginBottom="65dp"
+                    android:backgroundTint="@color/white"
+                    android:hint="XXX"
+                    android:textColorHint="@color/white"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/Titlesodu_txt"
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:layout_above="@+id/sodu_txt"
+                    android:layout_marginEnd="38dp"
+                    android:text="Số dư"
+                    android:layout_centerHorizontal="true"
+                    android:textColor="#D3CACA"
+                    android:textSize="20sp" />
+                <EditText
+                    android:id="@+id/sodu_txt"
+                    android:layout_width="120dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginEnd="239dp"
+                    android:layout_centerHorizontal="true"
+                    android:hint="0.0"
+                    android:inputType="date"
+                    android:textSize="20sp"
+                    android:textColorHint="@color/white"
+                    android:backgroundTint="@color/white"/>
+
+            </RelativeLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="____________________________________________"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="20dp"
+                android:layout_marginTop="30dp"
+                android:layout_gravity="center"
+                />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                >
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/baseline_shopping_cart_24"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="20dp"
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total : "
+                    android:textColor="@color/white"
+                    android:textSize="25sp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginLeft="20dp"
+                    />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/totalPrice"
+                    android:text="$30"
+                    android:textColor="#D3CACA"
+                    android:textSize="25sp"
+                    android:layout_marginTop="10dp"
+                    />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

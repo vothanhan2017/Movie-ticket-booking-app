@@ -1,0 +1,13 @@
+<!-- res/drawable/custom_border_selected.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:bottom="2dp">
+        <shape>
+            <solid android:color="@android:color/transparent" />
+            <corners android:radius="0dp" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/selected_color"
+                />
+        </shape>
+    </item>
+</layer-list>

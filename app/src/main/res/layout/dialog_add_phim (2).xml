@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    android:orientation="vertical"
+    >
+    <EditText
+        android:id="@+id/edAvatar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập avatar"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edDaodien"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập đao diễn"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edTenphim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập tên phim"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edTheloai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập thể loại"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edThoiluong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập thời lượng"
+        android:textSize="20sp"
+        android:inputType="number"
+        />
+    <EditText
+        android:id="@+id/edNgaychieu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập ngày chiếu"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edDotuoi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập độ tuổi"
+        android:textSize="20sp"
+        android:inputType="number"
+        />
+    <EditText
+        android:id="@+id/edGiatien"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập giá tiền"
+        android:textSize="20sp"
+        android:inputType="number"
+        />
+    <EditText
+        android:id="@+id/edTomtat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập tóm tắt"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edTrailer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập trailer"
+        android:textSize="20sp"
+        />
+
+</LinearLayout>

@@ -1,0 +1,10 @@
+<!-- res/drawable/gradient_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Define the gradient with transparency -->
+    <gradient
+        android:startColor="#80130B2B"
+    android:endColor="#130B2B"
+    android:angle="270"/>
+
+</shape>

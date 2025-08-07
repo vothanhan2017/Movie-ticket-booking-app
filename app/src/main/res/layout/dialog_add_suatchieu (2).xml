@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    android:orientation="vertical"
+    >
+    <Spinner
+        android:id="@+id/edMaPhim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập mã phim"
+        android:inputType="number"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edGioBatDau"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="time"
+        android:hint="Nhập giờ bắt đầu "
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edMaPhong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập mã phòng"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edMaRap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập mã rạp"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edNgayChieu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập ngày chiếu"
+        android:textSize="20sp"
+        android:inputType="datetime"
+        />
+
+
+</LinearLayout>

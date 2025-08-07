@@ -1,0 +1,15 @@
+<!-- res/drawable/circular_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Hình tròn sử dụng thuộc tính shape -->
+    <solid android:color="#ffffff" />
+    <corners android:radius="300dp" />
+
+    <!-- Thêm padding -->
+    <padding
+        android:left="10dp"
+        android:top="10dp"
+        android:right="10dp"
+        android:bottom="10dp" />
+
+</shape>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:id="@+id/fragmentDetail_layout"
+    >
+
+    <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="1100dp"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/background"
+                android:orientation="vertical"
+                tools:ignore="WebViewLayout">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="15dp"
+                    android:text="Thông tin chi tiết"
+                    android:textColor="@color/white"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="30sp"
+                    android:layout_marginTop="25dp"
+                    android:fontFamily="cursive"
+                    android:text="Trailer"
+                    android:textColor="@color/white"
+                    android:textSize="30sp" />
+                <WebView
+                    android:id="@+id/trailer"
+                    android:layout_width="370dp"
+                    android:layout_height="220dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="15dp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="25dp"
+                    android:layout_marginTop="25dp"
+                    android:fontFamily="sans-serif"
+                    android:textStyle="bold"
+                    android:text="Mô tả"
+                    android:textColor="#EFE8E8"
+                    android:textSize="25sp" />
+
+                <TextView
+                    android:layout_width="350dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="25dp"
+                    android:layout_marginTop="10dp"
+                    android:text="Với danh tính của Người Nhện giờ đã được tiết lộ, Peter đã nhờ đến sự giúp đỡ của Doctor Strange. Khi một câu thần chú sai, những kẻ thù nguy hiểm từ các thế giới khác bắt đầu xuất hiện, buộc Peter phải khám phá ra ý nghĩa thực sự của việc trở thành Người Nhện."
+                    android:textColor="#EFE8E8"
+                    android:textSize="20sp"
+                    android:justificationMode="inter_word"
+                    android:id="@+id/txtMoTa"
+                    />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="20dp"
+                    >
+                    <ImageView
+                        android:layout_width="25dp"
+                        android:layout_height="25dp"
+                        android:src="@drawable/baseline_calendar_month_24"
+                        android:layout_marginLeft="30dp"
+                        />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="2022"
+                        android:textColor="#EFE8E8"
+                        android:textSize="20sp"
+                        android:layout_marginLeft="20dp"
+                        android:id="@+id/txtNgayChieu"
+                        />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="25dp"
+                        android:layout_height="25dp"
+                        android:layout_marginLeft="30dp"
+                        android:src="@drawable/baseline_access_time_24" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="20dp"
+                        android:text="130 phút"
+                        android:textColor="#EFE8E8"
+                        android:textSize="20sp"
+                        android:id="@+id/txtThoiLuong"/>
+                </LinearLayout>
+
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_marginTop="30dp"
+                   android:orientation="horizontal"
+                   >
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="Tác giả :"
+                       android:textSize="25sp"
+                       android:textStyle="bold"
+                       android:textColor="#EFE8E8"
+                       android:layout_marginLeft="30dp"
+                       />
+                   <TextView
+                       android:layout_width="wrap_content"
+                       android:layout_height="wrap_content"
+                       android:text="Jon Watts"
+                       android:textColor="#EFE8E8"
+                       android:textSize="22dp"
+                       android:layout_marginLeft="8dp"
+                       android:id="@+id/txtTacGia"
+                       />
+               </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal"
+                    >
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Diễn viên :"
+                        android:textSize="25sp"
+                        android:textStyle="bold"
+                        android:textColor="#EFE8E8"
+                        android:layout_marginLeft="30dp"
+                        />
+                    <TextView
+                        android:layout_width="250dp"
+                        android:layout_height="wrap_content"
+                        android:text="Tom Holland, Zendaya, Jacob Batalon, Tony Revolori, Jamie Foxx, Willem Dafoe."
+                        android:textColor="#EFE8E8"
+                        android:textSize="20dp"
+                        android:layout_marginLeft="8dp"
+                        android:justificationMode="none"
+                        />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:orientation="horizontal"
+                    >
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Thể loại :"
+                        android:textSize="25sp"
+                        android:textStyle="bold"
+                        android:textColor="#EFE8E8"
+                        android:layout_marginLeft="30dp"
+                        />
+                    <TextView
+                        android:layout_width="250dp"
+                        android:layout_height="wrap_content"
+                        android:text="Hành động, Phiêu lưu, Giả tưởng"
+                        android:textColor="#EFE8E8"
+                        android:textSize="20dp"
+                        android:layout_marginLeft="8dp"
+                        android:justificationMode="none"
+                        android:id="@+id/txtTheLoai"
+                        />
+                </LinearLayout>
+
+            </LinearLayout>
+
+</LinearLayout>

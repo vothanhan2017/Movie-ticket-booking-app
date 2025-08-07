@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    android:orientation="vertical"
+    >
+    <EditText
+        android:id="@+id/edSDT"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập sđt rạp"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edEmailRap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập email rạp "
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edGioMoCua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập giờ mở cửa"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edGioDongCua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập giờ đóng cửa"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edNgayThanhLap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập ngày thành lập"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edQuan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập quận"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edThanhPhoRap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập thành phố"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edDoanhThu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập doanh thu"
+        android:inputType="number"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edSoPhong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập số lượng phòng"
+        android:inputType="number"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edSoGhe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập số lượng ghế mỗi phòng"
+        android:inputType="number"
+        android:textSize="20sp"
+        />
+    <EditText
+        android:id="@+id/edSoHang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập số lượng hàng mỗi phòng"
+        android:inputType="number"
+        android:textSize="20sp"
+        />
+
+</LinearLayout>
